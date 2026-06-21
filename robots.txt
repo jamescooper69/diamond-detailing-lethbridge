@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://diamondautodetailing.com/sitemap.xml
+Sitemap: https://diamonddetailinglethbridge.site/sitemap.xml
